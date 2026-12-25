@@ -1,0 +1,14 @@
+name: TradePlugin
+version: 1.0.0
+main: me.trade.TradePlugin
+api-version: '26.4'
+commands:
+  거래:
+    description: 거래 신청
+    usage: /거래 <닉네임>
+  거래수락:
+    description: 거래 수락
+    usage: /거래수락 [닉네임]
+  거래거절:
+    description: 거래 거절
+    usage: /거래거절 [닉네임]
